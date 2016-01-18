@@ -1,0 +1,14 @@
+A task has the following structure:
+* **id** — unique task ID. Autoincremented.
+* **site** — site version: 0 (Russian) or 1 (English).
+* **author_id** — blog ID.
+* **coauthor_name** — co-author's blog ID.
+* **status** — [[status|Statuses-of-Tasks]] of the task.
+* **pages_parsed** — number of pages of a blog parsed.
+* **posts** — number of posts written in the FB2 file.
+* **images_count** — number of images embedded in the FB2 file.
+* **real_name** — real name of the author.
+* **real_surname** — real surname of the author.
+* **images** — embed (1) or do not embed (0) images into the FB2 file.
+* **busy** — task processing timer.
+* **time** — timestamp when the task was last updated.
