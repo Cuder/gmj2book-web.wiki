@@ -1,0 +1,11 @@
+Tasks may have the following statuses:
+# The tool is now parsing a blog.
+# All posts of a blog are in the DB.
+# The tool is now writing posts to an FB2 file.
+# All posts of a blog are in the FB2 file.
+# The tool is now embedding images into the FB2 file.
+# All images are embedded.
+# The tool is now archiving the FB2.
+# The book is ready.
+
+The initial status of a task is 0.
